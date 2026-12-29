@@ -8,10 +8,10 @@ import (
 )
 
 var (
-	reError = regexp.MustCompile("(?i)\b(FATAL|PANIC|ERROR|ERR|EXCEPTION|TRACEBACK)\b")
-	reWarn  = regexp.MustCompile("(?i)\b(WARN|WARNING|DEPRECATED|RETRYING|TIMEOUT)\b")
-	reDebug = regexp.MustCompile("(?i)\b(DEBUG|TRACE)\b")
-	reInfo  = regexp.MustCompile("(?i)\b(INFO|STARTED|LISTENING|READY|CONNECTED)\b")
+	reError = regexp.MustCompile(`(?i)\b(FATAL|PANIC|ERROR|ERR|EXCEPTION|TRACEBACK)\b`)
+	reWarn  = regexp.MustCompile(`(?i)\b(WARN|WARNING|DEPRECATED|RETRYING|TIMEOUT)\b`)
+	reDebug = regexp.MustCompile(`(?i)\b(DEBUG|TRACE)\b`)
+	reInfo  = regexp.MustCompile(`(?i)\b(INFO|STARTED|LISTENING|READY|CONNECTED)\b`)
 )
 
 // Entry is the canonical structured log schema broadcast to Web UI and TUI clients.

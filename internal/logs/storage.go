@@ -28,7 +28,7 @@ func PickDirectory() (string, error) {
 		psScript := "Add-Type -AssemblyName System.Windows.Forms; $f = New-Object System.Windows.Forms.FolderBrowserDialog; $f.Description = 'Select DockPulse log storage folder'; if ($f.ShowDialog() -eq 'OK') { Write-Output $f.SelectedPath }"
 		cmd = exec.Command("powershell", "-NoProfile", "-STA", "-Command", psScript)
 	case "darwin":
-		cmd = exec.Command("osascript", "-e", "POSIX path of (choose folder with prompt "Select DockPulse log storage folder")")
+		cmd = exec.Command("osascript", "-e", `POSIX path of (choose folder with prompt "Select DockPulse log storage folder")`)
 	default:
 		cmd = exec.Command("zenity", "--file-selection", "--directory", "--title=Select DockPulse log storage folder")
 	}

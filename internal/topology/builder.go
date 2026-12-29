@@ -30,7 +30,7 @@ type Graph struct {
 	Edges []Edge `json:"edges"`
 }
 
-var reHostPort = regexp.MustCompile(`(?:([a-z][a-z0-9+.-]*)://(?:[^@/s]+@)?)?([a-zA-Z0-9_-]+):(d{2,5})`)
+var reHostPort = regexp.MustCompile(`(?:([a-z][a-z0-9+.-]*)://(?:[^@/\s]+@)?)?([a-zA-Z0-9_-]+):(\d{2,5})`)
 
 func Build(containers []docker.ContainerInfo, procs []processes.ProcessInfo) Graph {
 	graph := Graph{Nodes: []Node{}, Edges: []Edge{}}
