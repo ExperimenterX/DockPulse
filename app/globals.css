@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme inline {
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0b0d11;
+    color: #edf0f5;
+  }
+
+  * {
+    border-color: #232a36;
+  }
+}
+
+/* Custom slim dark scrollbars for log streams and code panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d11;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232a36;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* React Flow dark observability surface refinements */
+.react-flow__controls {
+  box-shadow: none !important;
+  border: 1px solid #232a36 !important;
+  border-radius: 8px !important;
+  overflow: hidden;
+  background: #12161d !important;
+}
+
+.react-flow__controls-button {
+  background: #12161d !important;
+  border-bottom: 1px solid #232a36 !important;
+  color: #94a3b8 !important;
+  fill: #94a3b8 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #181d26 !important;
+  color: #edf0f5 !important;
+  fill: #edf0f5 !important;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none !important;
+}
+
+.react-flow__minimap {
+  background: #12161d !important;
+  border: 1px solid #232a36 !important;
+  border-radius: 8px !important;
+}
+
+.react-flow__attribution {
+  background: transparent !important;
+  color: #475569 !important;
+  font-size: 9px !important;
+  opacity: 0.65;
+}
+
+.react-flow__attribution a {
+  color: #64748b !important;
+}
+
+.react-flow__edge-text {
+  fill: #cbd5e1 !important;
+  font-family: var(--font-jetbrains-mono), monospace !important;
+  font-size: 10px !important;
+}
+
+.react-flow__edge-textbg {
+  fill: #12161d !important;
+  stroke: #232a36 !important;
+  stroke-width: 1px !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

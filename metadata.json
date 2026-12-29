@@ -1,0 +1,6 @@
+{
+  "name": "DockPulse",
+  "description": "Local developer observability hub for Docker containers, service topology, unified logs, bare-metal processes, and Chrome tab memory — paired with the complete downloadable Go + React codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
